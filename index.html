@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing page</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(120deg,#1f1c2c,#928dab);
+color:white;
+}
+
+/* Navbar */
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 50px;
+background:rgba(0,0,0,0.3);
+}
+
+nav h2{
+margin:0;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#00f7ff;
+}
+
+/* Hero Section */
+
+.hero{
+text-align:center;
+padding:120px 20px;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:30px;
+}
+
+.hero button{
+padding:15px 30px;
+border:none;
+background:#00f7ff;
+color:black;
+font-size:16px;
+border-radius:30px;
+cursor:pointer;
+}
+
+.hero button:hover{
+background:white;
+}
+
+/* Cards */
+
+.container{
+display:flex;
+justify-content:center;
+gap:30px;
+padding:50px;
+}
+
+.card{
+background:white;
+color:black;
+width:220px;
+padding:25px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:rgba(0,0,0,0.3);
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>FutureTech</h2>
+
+<div>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Services</a>
+<a href="#">Contact</a>
+</div>
+
+</nav>
+
+<section class="hero">
+
+<h1>Build Your Future With Web Development</h1>
+<p>Create modern websites using HTML, CSS and JavaScript.</p>
+
+<button>Start Learning</button>
+
+</section>
+
+<div class="container">
+
+<div class="card">
+<h3>HTML</h3>
+<p>Structure of websites and web pages.</p>
+</div>
+
+<div class="card">
+<h3>CSS</h3>
+<p>Design beautiful and responsive layouts.</p>
+</div>
+
+<div class="card">
+<h3>JavaScript</h3>
+<p>Add interactivity and dynamic features.</p>
+</div>
+
+</div>
+
+<footer>
+<p>Created by Jaya Bhanu</p>
+</footer>
+
+</body>
+</html>
